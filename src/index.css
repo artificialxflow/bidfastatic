@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-navy: #1E40AF;
+  --color-brand-orange: #F97316;
+  --color-brand-green: #22C55E;
+  --color-brand-gray-light: #F8FAFC;
+  --color-brand-ink: #0F172A;
+  --color-brand-line: #E2E8F0;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-gray-light text-brand-ink;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-2.5 bg-brand-orange text-white rounded-[10px] font-bold hover:brightness-110 transition-all duration-200 shadow-sm active:scale-95;
+  }
+  
+  .btn-outline {
+    @apply px-6 py-2.5 border-2 border-brand-navy text-brand-navy rounded-[10px] font-bold hover:bg-brand-navy hover:text-white transition-all duration-200;
+  }
+  
+  .card-standard {
+    @apply bg-white border border-brand-line rounded-[20px] overflow-hidden shadow-sm transition-all duration-300;
+  }
+
+  .hero-title-bold {
+    @apply text-4xl sm:text-7xl font-[900] leading-[1.05] tracking-tighter;
+  }
+}

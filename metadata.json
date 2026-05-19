@@ -1,0 +1,6 @@
+{
+  "name": "بیدفا | پلتفرم مزایده آنلاین",
+  "description": "پلتفرم مدرن مزایده آنلاین با رابط کاربری فارسی، طراحی ریسپانسیو و پنل مدیریت پیشرفته",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
